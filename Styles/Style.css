@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Figtree", sans-serif;
+}
+
+
+:root{
+    --mobile-breakpoint: 375px;
+    --color-Yellow: hsl(47, 88%, 63%);
+    --color-White: hsl(0, 0%, 100%);
+    --color-Gray-500: hsl(0, 0%, 42%);
+    --color-Gray-950: hsl(0, 0%, 7%);
+
+}
+body{
+    background-color: var(--color-Yellow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    
+}
+img{
+    width: 100%;
+    border-radius: 11px;
+}
+
+.conteiner{
+    background-color: var(--color-White);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align:left;
+    padding: 20px;
+    width: 20rem;
+    border-radius: 20px;
+    box-shadow: 8px 8px ;
+    border: 1px solid black;
+    
+}
+.cont-text{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 12px;
+}
+#parrafo-1{
+    font-size: 0.75rem;
+}
+h1{
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+#parrafo-2{
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  color: var(--color-Gray-500);
+  font-size: 0.83rem;
+}
+.foot{
+    /* background-color: blue; */
+    position: relative;
+    right: 81px;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    margin-top: 20px;
+    
+    
+}
+.img-foot{
+    width: 28px;
+    margin-right: 12px;
+}
+.text-foot{
+    padding-top: 7px;
+    font-size: 0.75rem;
+    font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+.cont-lear{
+   display: flex;
+   
+    
+    
+    
+    
+    
+}
+.lear{
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    font-size: 0.7rem;
+    padding: 5px 10px;
+    border-radius: 4px;
+    /* <weight>: Use a value from 300 to 900
+    <uniquifier>: Use a unique and descriptive class name */
+
+
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+
+    
+    background-color: var(--color-Yellow);
+    
+}
+
+
+
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%)}
